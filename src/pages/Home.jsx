@@ -10,7 +10,7 @@ const Home = () => {
             style={{ paddingTop: "50%" }}
           >
             <img
-              src="/public/ปกหน้า.png"
+              src="/img/ปกหน้า.png"
               alt="Chiangkhan River Mountain Resort"
               className="absolute inset-0 w-full h-full object-cover"
             />
